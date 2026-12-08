@@ -334,6 +334,18 @@ h2 { font-size: clamp(40px, 4.8vw, 60px); line-height: 1.08; letter-spacing: -0.
 .page .button { background: var(--navy); color: #fff; margin-top: 18px; }
 .page .button:hover { background: var(--ink); }
 
+/* Councils & public sector */
+
+.sector { background: var(--navy-2); color: #fff; padding: 110px 0 120px; }
+.sector .section-note { color: var(--on-dark); max-width: 380px; }
+.sector-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 0 0 48px; padding: 0; list-style: none; border-top: 1px solid var(--line-dark); }
+.sector-grid li { padding: 30px 28px 34px 0; border-bottom: 1px solid var(--line-dark); }
+.sector-grid li:not(:nth-child(3n+1)) { padding-left: 28px; border-left: 1px solid var(--line-dark); }
+.sector-grid h3 { margin: 0 0 12px; font: 600 21px/1.25 var(--display); letter-spacing: -.02em; }
+.sector-grid p { margin: 0; font-size: 15.5px; line-height: 1.7; color: var(--on-dark); }
+.sector-grid a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.sector :focus-visible { outline-color: var(--sage); }
+
 /* Case study pages */
 
 .case-hero { position: relative; overflow: hidden; padding: 100px 0 90px; background: var(--navy); color: #fff; }
@@ -390,6 +402,9 @@ h2 { font-size: clamp(40px, 4.8vw, 60px); line-height: 1.08; letter-spacing: -0.
 }
 
 @media (max-width: 1100px) {
+  .sector-grid { grid-template-columns: 1fr 1fr; }
+  .sector-grid li:not(:nth-child(3n+1)) { padding-left: 0; border-left: 0; }
+  .sector-grid li:nth-child(even) { padding-left: 28px; border-left: 1px solid var(--line-dark); }
   .case-section { grid-template-columns: 1fr; gap: 20px; }
   .case-stats { grid-template-columns: 1fr 1fr; row-gap: 26px; }
   .case-stats li:nth-child(3) { padding-left: 0; border-left: 0; }
@@ -444,6 +459,9 @@ h2 { font-size: clamp(40px, 4.8vw, 60px); line-height: 1.08; letter-spacing: -0.
   .phones img { scroll-snap-align: center; border-width: 4px; border-radius: 16px; }
 
   .about { gap: 0; }
+  .sector { padding: 80px 0 84px; }
+  .sector-grid { grid-template-columns: 1fr; }
+  .sector-grid li, .sector-grid li:nth-child(n) { padding: 24px 0 26px; border-left: 0; }
   .header .case-nav { display: flex; position: static; flex-direction: row; align-items: center; gap: 14px; padding: 0; background: none; border: 0; box-shadow: none; font-size: 15px; }
   .header .case-nav a { border: 0; padding: 8px 0; }
   .header .case-nav .nav-cta { margin: 0; padding: 10px 14px; white-space: nowrap; }
