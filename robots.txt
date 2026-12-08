@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dholmes-consulting.co.uk/sitemap.xml
