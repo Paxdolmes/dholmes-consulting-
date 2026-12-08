@@ -20,13 +20,19 @@ The enquiry form opens the visitor's own email app with their message filled in,
 
 Every page passes automated WCAG 2.2 AA accessibility checks (axe) on desktop and phone sizes.
 
-## Publishing on Cloudflare Pages
+## Publishing
 
-1. In Cloudflare, go to **Workers & Pages → Create → Pages → Connect to Git** and pick this repository.
-2. Framework preset **None**, build command blank, build output directory **/**. Save and deploy.
-3. In the new project, open **Custom domains → Set up a custom domain** and enter `dholmes-consulting.co.uk` (then `www.dholmes-consulting.co.uk`).
+The site runs on Cloudflare as a Worker called `dholmes-consulting`, attached to dholmes-consulting.co.uk and www (www redirects to the main address). `deploy/build-worker.mjs` bundles the files above into `deploy/worker.js`, which is uploaded with one API call:
 
-After that, every change merged into `main` goes live by itself.
+```bash
+node deploy/build-worker.mjs
+curl -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+  "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/dholmes-consulting" \
+  -F 'metadata={"main_module":"worker.js","compatibility_date":"2026-12-01"};type=application/json' \
+  -F "worker.js=@deploy/worker.js;type=application/javascript+module"
+```
+
+The **Check the live site** workflow loads the live addresses from outside and reports what they return.
 
 ## Before launch
 
