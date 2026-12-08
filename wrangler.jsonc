@@ -1,0 +1,9 @@
+// Cloudflare Workers Builds reads this on every push: it bundles the site into deploy/worker.js, then deploys it.
+// The custom domains (dholmes-consulting.co.uk and www) are attached in the Cloudflare dashboard.
+{
+  "name": "dholmes-consulting",
+  "main": "deploy/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "build": { "command": "node deploy/build-worker.mjs" }
+}

@@ -3,7 +3,7 @@
 import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
 import { join, extname } from "node:path";
 
-const FILES = ["index.html", "privacy.html", "net-zero.html", "404.html", "styles.css", "script.js", "favicon.svg",
+const FILES = ["index.html", "privacy.html", "net-zero.html", "paxen.html", "404.html", "styles.css", "script.js", "favicon.svg",
   "favicon-32.png", "apple-touch-icon.png", "robots.txt", "sitemap.xml", "assets", "fonts"];
 const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8",
   ".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp", ".woff2": "font/woff2", ".txt": "text/plain; charset=utf-8", ".xml": "application/xml" };
