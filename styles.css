@@ -220,7 +220,11 @@ h2 { font-size: clamp(40px, 4.8vw, 60px); line-height: 1.08; letter-spacing: -0.
 /* Work */
 
 .work { padding-top: 115px; padding-bottom: 120px; }
-.projects { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.page ul { padding-left: 22px; }
+.page li { margin-bottom: 8px; }
+.page li strong { color: var(--ink); }
+.signature { margin-top: 36px; font-weight: 600; color: var(--ink) !important; }
 .project {
   display: flex; flex-direction: column;
   padding: 38px 40px 40px; background: #fff; border: 1px solid var(--line);
@@ -325,6 +329,10 @@ h2 { font-size: clamp(40px, 4.8vw, 60px); line-height: 1.08; letter-spacing: -0.
 .page .button:hover { background: var(--ink); }
 
 /* Tablet */
+
+@media (max-width: 1250px) {
+  .projects { grid-template-columns: 1fr 1fr; }
+}
 
 @media (max-width: 1100px) {
   .cards { grid-template-columns: repeat(2, 1fr); }
