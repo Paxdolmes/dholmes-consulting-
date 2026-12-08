@@ -13,8 +13,8 @@ jobs:
     steps:
       - name: Load each address
         run: |
-          sleep 30 # check run: net zero travel wording
-          for u in https://dholmes-consulting.co.uk/ https://www.dholmes-consulting.co.uk/ https://dholmes-consulting.co.uk/privacy.html https://dholmes-consulting.co.uk/net-zero.html https://dholmes-consulting.co.uk/fonts/manrope.woff2 https://dholmes-consulting.co.uk/nope https://dholmes-consulting.danholmes123.workers.dev/; do
+          sleep 30 # check run: paxen screenshots
+          for u in https://dholmes-consulting.co.uk/ https://www.dholmes-consulting.co.uk/ https://dholmes-consulting.co.uk/privacy.html https://dholmes-consulting.co.uk/net-zero.html https://dholmes-consulting.co.uk/assets/paxen/today-normal.webp https://dholmes-consulting.co.uk/fonts/manrope.woff2 https://dholmes-consulting.co.uk/nope https://dholmes-consulting.danholmes123.workers.dev/; do
             echo "$u -> $(curl -sS -o /tmp/body -w '%{http_code} %{content_type} %{redirect_url}' "$u") $(grep -o "<title>[^<]*" /tmp/body | head -1) $(grep -o "travel by train[^.]*" /tmp/body | head -1)"
           done
           curl -sSI https://dholmes-consulting.co.uk/ | grep -iE 'content-security|x-frame|strict|server'

@@ -241,6 +241,12 @@ h2 { font-size: clamp(40px, 4.8vw, 60px); line-height: 1.08; letter-spacing: -0.
 }
 .project .underlink { align-self: flex-start; }
 
+.showcase { margin: 28px 0 0; padding: 48px 40px 34px; background: var(--stone); }
+.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 270px)); justify-content: center; gap: clamp(16px, 3vw, 44px); }
+.phones img { width: 100%; height: auto; border-radius: 22px; border: 6px solid var(--navy); box-shadow: 0 18px 40px #101d2b26; background: #fff; }
+.showcase figcaption { margin: 28px auto 0; max-width: 640px; text-align: center; font-size: 15.5px; color: var(--muted); }
+.showcase figcaption strong { color: var(--ink); }
+
 /* Approach */
 
 .approach { background: var(--stone); padding: 115px 0; }
@@ -381,6 +387,9 @@ h2 { font-size: clamp(40px, 4.8vw, 60px); line-height: 1.08; letter-spacing: -0.
 
   .project { padding: 30px 24px 32px; }
   .project h3 { font-size: 28px; }
+  .showcase { padding: 28px 16px 24px; margin-left: calc(var(--gutter) * -0.5); margin-right: calc(var(--gutter) * -0.5); }
+  .phones { grid-template-columns: repeat(3, 72%); justify-content: start; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .phones img { scroll-snap-align: center; border-width: 4px; border-radius: 16px; }
 
   .about { gap: 0; }
   .enquiry { padding: 26px 20px 24px; margin: 0 calc(var(--gutter) * -0.4); }
