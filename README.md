@@ -9,6 +9,7 @@ The website for dholmes-consulting.co.uk: a fast, accessible static site with no
 | `index.html` | The home page: services, selected work, approach, about and the enquiry form |
 | `privacy.html` | Privacy notice (no cookies, no tracking) |
 | `404.html` | Page-not-found page |
+| `newbridge-demo/index.html` | Tender demo: Newbridge Memo heritage platform prototype (not in the sitemap; noindex; looser CSP set in `deploy/build-worker.mjs`) |
 | `styles.css`, `script.js` | Design, and the mobile menu, enquiry form and copy buttons |
 | `fonts/` | Manrope and DM Sans, served from the site itself (SIL Open Font License) |
 | `assets/og-image.png` | The picture shown when the link is shared |
