@@ -152,7 +152,7 @@ footer.site strong{font-family:var(--head);text-transform:uppercase;letter-spaci
 .ico{width:1.1em;height:1.1em;vertical-align:-.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .hero.photo{background:#022b2d;padding:6.5rem 0 5.5rem;text-align:left}
 .hero.photo:before{display:none}
-.hero.photo .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;filter:saturate(.85)}
+.hero.photo .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 40%;filter:saturate(.9)}
 .hero.photo .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,43,45,.94) 0%,rgba(3,82,85,.82) 45%,rgba(3,82,85,.25) 100%)}
 .hero.photo h1{margin-left:0;max-width:14ch}
 .hero.photo p{margin-left:0}
@@ -633,7 +633,7 @@ function toast(m){const d=document.createElement('div');d.className='toast';d.se
 card=function(i){const p=PHOTOS[ITEM_PHOTO[i.id]];
  return `<div class="card t-${i.type}"><a href="#/item/${i.id}" style="color:inherit;text-decoration:none;display:flex;flex-direction:column;height:100%"><div class="art${p?' has-img':''}" aria-hidden="true">${p?`<img src="${p.src}" alt="" loading="lazy"><span class="badge">${ic(i.type)}</span>`:ic(i.type)}</div><div class="body"><span class="tag">${esc(t(i.type))}</span> <span class="count">${esc(i.date||'')}</span><h3>${esc(title(i))}</h3><p>${esc(summ(i))}</p></div></a>${favBtn(i.id)}</div>`};
 const _home=V.home;
-V.home=()=>{const h=_home();const p=PHOTOS.hall;const n=all().length;
+V.home=()=>{const h=_home();const p=PHOTOS.entrance;const n=all().length;
  const hero=`<div class="hero photo"><img class="bg" src="${p.src}" alt="" fetchpriority="high"><div class="shade"></div><div class="wrap"><div class="kicker">${t('hero_k')}</div><h1>${t('hero_h')}</h1><p>${t('hero_p')}</p>
  <form class="search" role="search" onsubmit="location.hash='#/explore?q='+encodeURIComponent(this.q.value);return false"><label class="sr" for="q">${t('search_btn')}</label><input id="q" name="q" list="sugg" autocomplete="off" placeholder="${t('search_ph')}"><button class="btn">${t('search_btn')}</button></form>
  <div class="quick" aria-label="Popular searches">${["Dire Straits","cinema","colliery","1925","Restoration","ballroom"].map(x=>`<a href="#/explore?q=${encodeURIComponent(x)}">${x}</a>`).join('')}</div></div>
