@@ -148,6 +148,118 @@ footer.site strong{font-family:var(--head);text-transform:uppercase;letter-spaci
 .share-band h2{color:#fff}.share-band .lede{color:#fff}
 .share-band .btn{background:#fff;color:var(--coral)}.share-band .btn:hover{background:var(--teal);color:#fff}
 .share-band .panel h3{color:var(--teal)}
+/* ===== v6 upgrade ===== */
+.ico{width:1.1em;height:1.1em;vertical-align:-.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero.photo{background:#022b2d;padding:6.5rem 0 5.5rem;text-align:left}
+.hero.photo:before{display:none}
+.hero.photo .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;filter:saturate(.85)}
+.hero.photo .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,43,45,.94) 0%,rgba(3,82,85,.82) 45%,rgba(3,82,85,.25) 100%)}
+.hero.photo h1{margin-left:0;max-width:14ch}
+.hero.photo p{margin-left:0}
+.hero.photo .search{margin-left:0}
+.hero .credit,.ph-credit{font-size:.7rem;color:rgba(255,255,255,.8)}
+.hero .credit{position:absolute;right:.8rem;bottom:.5rem;z-index:2}
+.hero .credit a,.ph-credit a{color:inherit}
+.hero .quick{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.hero .quick a{color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.25rem .8rem;font-size:.82rem;text-decoration:none}
+.hero .quick a:hover{background:#fff;color:var(--teal)}
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;padding-top:1.6rem;padding-bottom:1.6rem}
+.stats div{text-align:center}
+.stats b{display:block;font-family:var(--head);font-size:2.4rem;color:var(--teal);line-height:1}
+.stats span{font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.card .art{overflow:hidden}
+.card .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .art img{transform:scale(1.05)}
+.card .art.has-img:after{background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.35))}
+.card .art .ico{width:3rem;height:3rem;stroke-width:1.4;position:relative;z-index:1}
+.card .art .badge{position:absolute;left:.7rem;top:.7rem;z-index:2;background:rgba(255,255,255,.95);color:var(--teal);border-radius:999px;width:2.1rem;height:2.1rem;display:flex;align-items:center;justify-content:center}
+.card .art .badge .ico{width:1.15rem;height:1.15rem;stroke-width:2}
+.card{position:relative}
+.fav{position:absolute;right:.6rem;top:.6rem;z-index:3;background:rgba(255,255,255,.95);border:0;border-radius:999px;width:2.3rem;height:2.3rem;cursor:pointer;color:var(--coral);display:flex;align-items:center;justify-content:center}
+.fav[aria-pressed="true"] .ico{fill:var(--coral)}
+.fav:hover{transform:scale(1.08)}
+.figure{margin:0 0 1.4rem;border-radius:var(--radius);overflow:hidden;background:#000;position:relative}
+.figure img{display:block;width:100%;max-height:460px;object-fit:cover}
+.figure figcaption{background:#1b1b1b;color:#ddd;font-size:.78rem;padding:.55rem .9rem}
+.figure figcaption a{color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin:.2rem 0 1.2rem}
+.tools button,.tools a{display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.35rem .85rem;font:500 .82rem var(--body);color:var(--teal);cursor:pointer;text-decoration:none}
+.tools button:hover,.tools a:hover{border-color:var(--teal)}
+.tools button[aria-pressed="true"]{background:var(--coral);border-color:var(--coral);color:#fff}
+.gal{columns:3 280px;column-gap:1rem}
+.gal button{display:block;width:100%;margin:0 0 1rem;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#000;break-inside:avoid;position:relative;text-align:left}
+.gal img{display:block;width:100%;min-height:140px;background:#1d3d3e;transition:opacity .2s}
+.gal button:hover img{opacity:.85}
+.gal button span{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .8rem .6rem;color:#fff;font-size:.85rem;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;padding:2rem}
+.lb[hidden]{display:none}
+.lb figure{margin:0;max-width:min(1100px,92vw);color:#eee}
+.lb img{max-width:100%;max-height:78vh;display:block;margin:0 auto;border-radius:6px}
+.lb figcaption{margin-top:.7rem;font-size:.85rem;text-align:center}
+.lb figcaption a{color:#fff}
+.lb .x,.lb .pv,.lb .nx{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;width:3rem;height:3rem;font-size:1.4rem;cursor:pointer}
+.lb .x{top:1rem;right:1rem}.lb .pv{left:1rem;top:50%}.lb .nx{right:1rem;top:50%}
+.a11y{position:fixed;right:1rem;bottom:1rem;z-index:120}
+.a11y>button{background:var(--teal);color:#fff;border:3px solid #fff;border-radius:999px;width:3.4rem;height:3.4rem;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center}
+.a11y>button .ico{width:1.6rem;height:1.6rem}
+.a11y .pnl{position:absolute;right:0;bottom:4.2rem;width:290px;background:#fff;border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.25);padding:1rem 1.1rem}
+.a11y .pnl[hidden]{display:none}
+.a11y h2{font-size:1rem;margin:0 0 .6rem;color:var(--teal)}
+.a11y .opt{display:flex;justify-content:space-between;align-items:center;padding:.4rem 0;border-top:1px solid var(--line);font-size:.88rem}
+.a11y .opt button{background:var(--mist);border:1.5px solid var(--line);border-radius:999px;padding:.2rem .7rem;font:600 .8rem var(--body);cursor:pointer;color:var(--teal)}
+.a11y .opt button[aria-pressed="true"]{background:var(--teal);color:#fff;border-color:var(--teal)}
+html.fs-1{font-size:112%} html.fs-2{font-size:125%}
+html.fs-1 body{font-size:18px} html.fs-2 body{font-size:20px}
+html.hc body{background:#fff;color:#000}
+html.hc .card p,html.hc .lede,html.hc .count{color:#000!important}
+html.hc header.site,html.hc .hero,html.hc footer.site{background:#000!important}
+html.hc .hero.photo .bg,html.hc .hero.photo .shade{display:none}
+html.hc a{color:#00309a} html.hc header.site a,html.hc .hero a,html.hc footer.site a{color:#ffeb3b}
+html.hc .btn{background:#000;border:2px solid #ffeb3b;color:#ffeb3b}
+html.dys body{letter-spacing:.04em;word-spacing:.12em;line-height:1.95}
+html.dys h1,html.dys h2,html.dys h3,html.dys .serif{text-transform:none;letter-spacing:.03em}
+html.rm *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+html.rm .reveal{opacity:1;transform:none}
+.mapwrap{display:grid;grid-template-columns:2fr 1fr;gap:1.4rem;align-items:start}
+@media (max-width:860px){.mapwrap{grid-template-columns:1fr}}
+.map{background:#eaf1ee;border-radius:var(--radius);width:100%;height:auto;display:block}
+.map .pin{cursor:pointer}
+.map .pin circle.o{transition:r .2s}
+.map .pin:hover circle.o,.map .pin:focus circle.o,.map .pin.on circle.o{r:15}
+.map .pin:focus{outline:none}
+.map .pin:focus circle.o{stroke:var(--coral);stroke-width:4}
+.mapinfo img{width:100%;border-radius:10px;display:block;margin-bottom:.6rem}
+.bars{display:grid;gap:.55rem}
+.bars .r{display:grid;grid-template-columns:150px 1fr 48px;gap:.6rem;align-items:center;font-size:.85rem}
+.bars .t{background:var(--mist);border-radius:999px;height:14px;overflow:hidden}
+.bars .t i{display:block;height:100%;background:var(--teal);border-radius:999px}
+.bars .r:nth-child(even) .t i{background:var(--coral)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin:1rem 0 1.6rem}
+.kpis .panel b{display:block;font-family:var(--head);font-size:2.2rem;color:var(--teal);line-height:1.1}
+.kpis .panel span{font-size:.82rem;color:var(--muted)}
+.quiz .q{font-size:1.25rem;font-weight:600;margin:.4rem 0 1rem}
+.quiz .ans{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem}
+.quiz .ans button{background:#fff;border:2px solid var(--line);border-radius:12px;padding:.9rem;font:700 1.2rem var(--head);cursor:pointer;color:var(--teal)}
+.quiz .ans button:hover{border-color:var(--teal)}
+.quiz .ans button.ok{background:#2e7d4f;color:#fff;border-color:#2e7d4f}
+.quiz .ans button.no{background:var(--coral);color:#fff;border-color:var(--coral)}
+.pill-nav{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.featured{display:grid;grid-template-columns:1.2fr 1fr;gap:0;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 6px 18px rgba(3,82,85,.08)}
+.featured img{width:100%;height:100%;object-fit:cover;min-height:300px;display:block}
+.featured .txt{padding:2rem}
+@media (max-width:860px){.featured{grid-template-columns:1fr}}
+.sugg-note{font-size:.78rem;color:rgba(255,255,255,.8);margin-top:.5rem}
+.toast{position:fixed;left:50%;bottom:1.4rem;transform:translateX(-50%);background:#111;color:#fff;padding:.6rem 1.1rem;border-radius:999px;z-index:150;font-size:.88rem}
+@media print{.proto,header.site,footer.site,.a11y,.tools,.fav,.share-band,.graph{display:none!important}body{background:#fff}.wrap{max-width:none}a{color:#000}}
+@media (max-width:640px){.hero.photo{padding:4rem 0 3.5rem}.bars .r{grid-template-columns:100px 1fr 40px}.quiz .ans{grid-template-columns:1fr}}
+@media (min-width:981px){.bar{flex-wrap:wrap;row-gap:0;padding-top:.5rem}nav.main{order:3;width:100%;flex-wrap:nowrap;padding:.2rem 0 .6rem;margin-left:-.6rem}nav.main a{white-space:nowrap}nav.main a[data-nav="mine"]{margin-left:auto}.brand small{white-space:nowrap}}
+.share-band .panel p{color:var(--grey)}
+.menu-btn{display:none;background:none;border:1.5px solid rgba(255,255,255,.6);color:#fff;border-radius:999px;padding:.35rem .9rem;font:600 .85rem var(--body);cursor:pointer}
+@media (max-width:980px){.menu-btn{display:inline-flex;align-items:center;gap:.4rem}nav.main{display:none;width:100%;order:5;padding-bottom:.6rem}nav.main.open{display:flex}nav.main a{padding:.55rem .8rem}}
 </style>
 </head>
 <body>
@@ -164,11 +276,9 @@ footer.site strong{font-family:var(--head);text-transform:uppercase;letter-spaci
       <a href="#/explore" data-nav="explore" data-i18n="nav_explore">Explore</a>
       <a href="#/journeys" data-nav="journeys" data-i18n="nav_journeys">Story journeys</a>
       <a href="#/timeline" data-nav="timeline" data-i18n="nav_timeline">Timeline</a>
-      <a href="#/themes" data-nav="themes" data-i18n="nav_themes">Themes</a>
       <a href="#/building" data-nav="building" data-i18n="nav_building">The building</a>
       <a href="#/learning" data-nav="learning" data-i18n="nav_learning">Learning</a>
       <a href="#/contribute" data-nav="contribute" data-i18n="nav_contribute">Share a memory</a>
-      <a href="#/research" data-nav="research" data-i18n="nav_research">Researchers</a>
     </nav>
     <div class="lang" role="group" aria-label="Language / Iaith">
       <button type="button" data-lang="en" aria-pressed="true">English</button>
@@ -324,7 +434,7 @@ V.home=()=>{
  <form class="search" role="search" onsubmit="location.hash='#/explore?q='+encodeURIComponent(this.q.value);return false"><label class="sr" for="q">${t('search_btn')}</label><input id="q" name="q" placeholder="${t('search_ph')}"><button class="btn">${t('search_btn')}</button></form></div></div>
  <section><div class="wrap"><div class="sec-h"><div><h2>${t('j_h')}</h2><span class="count">${t('j_p')}</span></div><a href="#/journeys">${t('nav_journeys')} →</a></div>
  <div class="journeys">${JOURNEYS.map(j=>`<a class="journey" href="#/journey/${j.id}"><span class="kicker">${j.steps.length} stops</span><h3>${esc(LANG==='cy'?j.cy:j.title)}</h3><p>${esc(j.intro)}</p><span class="steps">Start the journey →</span></a>`).join('')}</div></div></section>
- <section style="padding-top:0"><div class="wrap"><h2 class="serif">${t('types_h')}</h2><div class="types">${["story","person","place","event","object","oral","contribution"].map(ty=>`<a href="#/explore?type=${ty}">${icons[ty]} ${t(ty)} <span>${counts[ty]||0}</span></a>`).join('')}</div></div></section>
+ <section style="padding-top:0"><div class="wrap"><h2 class="serif">${t('types_h')}</h2><div class="types">${["story","person","place","event","object","oral","contribution"].map(ty=>`<a href="#/explore?type=${ty}">${ic(ty)} ${t(ty)} <span>${counts[ty]||0}</span></a>`).join('')}</div></div></section>
  <section style="padding-top:0"><div class="wrap"><h2 class="serif">${t('recent_h')}</h2><div class="grid">${["story-picture-house","oral-sample-saturday-nights","event-1978-dire-straits","object-projectors"].map(id=>card(byId(id))).join('')}</div></div></section>
  <section class="share-band"><div class="wrap split"><div><h2 class="serif">${t('share_h')}</h2><p class="lede">${t('share_p')}</p><a class="btn" href="#/contribute">${t('share_btn')}</a></div>
  <div class="panel"><h3>Are you a researcher?</h3><p>Use advanced search, full catalogue metadata, citations and open data downloads.</p><a class="btn ghost small" href="#/research">${t('nav_research')} →</a></div></div></section>`;
@@ -334,7 +444,7 @@ V.explore=(qs)=>{
  let list=all().filter(i=>(ty==='all'||i.type===ty));
  if(q)list=list.filter(i=>[i.title,i.cy,i.summary,(i.body||[]).join(' '),(i.tags||[]).join(' '),i.date].join(' ').toLowerCase().includes(q));
  return `<div class="wrap"><div class="crumbs"><a href="#/">${t('nav_home')}</a> › ${t('nav_explore')}</div><h1 class="serif">${t('explore_h')}</h1>
- <form class="search" role="search" onsubmit="location.hash='#/explore?q='+encodeURIComponent(this.q.value)+'&type=${ty}';return false" style="margin-top:0"><label class="sr" for="q2">${t('search_btn')}</label><input id="q2" name="q" value="${esc(p.get('q')||'')}" placeholder="${t('search_ph')}" style="border:1px solid var(--line)"><button class="btn">${t('search_btn')}</button></form>
+ <form class="search" role="search" onsubmit="location.hash='#/explore?q='+encodeURIComponent(this.q.value)+'&type=${ty}';return false" style="margin-top:0"><label class="sr" for="q2">${t('search_btn')}</label><input id="q2" name="q" list="sugg" autocomplete="off" value="${esc(p.get('q')||'')}" placeholder="${t('search_ph')}" style="border:1px solid var(--line)"><button class="btn">${t('search_btn')}</button></form>
  <div class="filters" role="group" aria-label="Filter by type">${["all","story","person","place","event","object","oral","contribution"].map(x=>`<button aria-pressed="${x===ty}" onclick="location.hash='#/explore?type=${x}${q?'&q='+encodeURIComponent(q):''}'">${t(x)}</button>`).join('')}</div>
  <p class="count" aria-live="polite">${list.length} ${t('results')}</p><div class="grid">${list.map(card).join('')||'<p>No matches yet. Could you <a href="#/contribute">share a memory</a> about this?</p>'}</div></div>`;
 };
@@ -342,8 +452,8 @@ function relGraph(i){
  const rel=(i.related||[]).map(byId).filter(Boolean);const W=560,H=360,cx=W/2,cy=H/2-10,r=112;
  const nodes=rel.map((x,k)=>{const a=(k/rel.length)*Math.PI*2-Math.PI/2;return{x:cx+Math.cos(a)*r*1.6,y:cy+Math.sin(a)*r,it:x}});
  return `<svg class="graph" viewBox="0 0 ${W} ${H}" role="img" aria-label="Diagram of records connected to ${esc(i.title)}">${nodes.map(n=>`<line x1="${cx}" y1="${cy}" x2="${n.x}" y2="${n.y}" stroke="#cfdcdb" stroke-width="2"/>`).join('')}
- <circle cx="${cx}" cy="${cy}" r="34" fill="${typeColour[i.type]}"/><text x="${cx}" y="${cy+6}" text-anchor="middle" font-size="20">${icons[i.type]}</text>
- ${nodes.map(n=>`<a href="#/item/${n.it.id}"><circle cx="${n.x}" cy="${n.y}" r="22" fill="${typeColour[n.it.type]}"/><text x="${n.x}" y="${n.y+5}" text-anchor="middle" font-size="15">${icons[n.it.type]}</text><text x="${n.x}" y="${n.y+38}" text-anchor="middle" font-size="11" fill="#333">${esc(n.it.title.length>26?n.it.title.slice(0,24)+'…':n.it.title)}</text></a>`).join('')}</svg>`;
+ <circle cx="${cx}" cy="${cy}" r="34" fill="${typeColour[i.type]}"/><g transform="translate(${cx-16},${cy-16}) scale(1.33)" stroke="#fff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO[i.type]}</g>
+ ${nodes.map(n=>`<a href="#/item/${n.it.id}"><circle cx="${n.x}" cy="${n.y}" r="22" fill="${typeColour[n.it.type]}"/><g transform="translate(${n.x-10},${n.y-10}) scale(.83)" stroke="#fff" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICO[n.it.type]}</g><text x="${n.x}" y="${n.y+38}" text-anchor="middle" font-size="11" fill="#333">${esc(n.it.title.length>26?n.it.title.slice(0,24)+'…':n.it.title)}</text></a>`).join('')}</svg>`;
 }
 V.item=(id)=>{
  const i=byId(id);if(!i)return V.notfound();
@@ -352,7 +462,7 @@ V.item=(id)=>{
  <ul class="segments">${i.segments.map((s,k)=>`<li tabindex="0" onclick="seg(this,${k})" onkeydown="if(event.key==='Enter')seg(this,${k})"><time>${s[0]}</time><span>${esc(s[1])}</span></li>`).join('')}</ul></div>
  <div class="note warn"><strong>Placeholder.</strong> No real recording is used in this prototype. In the live platform, each recording has audio, a full verbatim transcript (searchable, synchronised with playback), captions for any video, a summary in English and Welsh, the interviewee's consent and rights status, and time-coded links to people, places and events.</div>`:'';
  return `<div class="wrap record"><div class="crumbs"><a href="#/">${t('nav_home')}</a> › <a href="#/explore?type=${i.type}">${t(i.type)}</a> › ${esc(title(i))}</div>
- <div class="split"><article><span class="tag">${icons[i.type]} ${t(i.type)}</span><h1>${esc(title(i))}</h1><p class="lede" ${LANG==='cy'&&i.cySummary?'lang="cy"':''}>${esc(summ(i))}</p>${LANG==='cy'&&i.cySummary?`<div class="note warn" role="note" lang="cy"><strong>Drafft Cymraeg.</strong> Testun drafft yw hwn sy'n aros am wiriad gan gyfieithydd proffesiynol. <span lang="en">(Welsh draft awaiting a professional translator's check.)</span></div>`:''}${player}
+ <div class="split"><article><span class="tag">${ic(i.type)} ${t(i.type)}</span><h1>${esc(title(i))}</h1><p class="lede" ${LANG==='cy'&&i.cySummary?'lang="cy"':''}>${esc(summ(i))}</p>${LANG==='cy'&&i.cySummary?`<div class="note warn" role="note" lang="cy"><strong>Drafft Cymraeg.</strong> Testun drafft yw hwn sy'n aros am wiriad gan gyfieithydd proffesiynol. <span lang="en">(Welsh draft awaiting a professional translator's check.)</span></div>`:''}${player}
  ${((LANG==='cy'&&i.cyBody)?i.cyBody:(i.body||[])).map(p=>`<p ${LANG==='cy'&&i.cyBody?'lang="cy"':''}>${esc(p)}</p>`).join('')}
  ${i.conflict?`<div class="note warn" role="note"><strong>Sources differ.</strong> ${esc(i.conflict)}</div>`:''}
  ${i.model3d?`<div class="note"><strong>3D ready.</strong> Objects like this can carry an interactive 3D model (glTF) alongside photographs, as the brief suggests for significant objects.</div>`:''}
@@ -480,15 +590,166 @@ const THEMES=[["mining","Mining and the miners","The colliers who paid for the M
 V.themes=()=>`<div class="wrap"><div class="crumbs"><a href="#/">${t('nav_home')}</a> › Themes</div><h1 class="serif">Themes</h1><p class="lede">Another way in: browse the collection by the big themes of the Memo's story.</p><div class="grid">${THEMES.map(([k,h,d])=>{const n=all().filter(i=>JSON.stringify(i).toLowerCase().includes(k)).length;return `<a class="card t-story" href="#/explore?q=${k}"><div class="art" aria-hidden="true" style="font-family:Oswald,sans-serif;font-size:2.6rem;font-weight:700">${n}</div><div class="body"><span class="tag">Theme</span><h3>${h}</h3><p>${d}</p></div></a>`}).join('')}</div></div>`;
 V.privacy=()=>`<div class="wrap"><h1 class="serif">Privacy notice (draft)</h1><p class="lede">How Newbridge Memo uses information when you share a memory or record an oral history.</p><ul><li><strong>What we collect:</strong> your contribution, the name you choose to show, and contact details if you give them.</li><li><strong>Why:</strong> to review and publish your contribution, and to contact you about it or about recording an oral history (with your consent).</li><li><strong>Lawful basis:</strong> consent, which you can withdraw at any time.</li><li><strong>Who sees it:</strong> contact details are seen only by Memo staff and moderators and are never published. Published contributions are public under CC BY 4.0.</li><li><strong>How long:</strong> contact details are kept for up to 2 years after your last contact with us. Published heritage content is kept permanently as part of the archive.</li><li><strong>Your rights:</strong> access, correction, deletion and objection under UK GDPR. Contact the Memo, or complain to the ICO.</li></ul><p class="note">To be finalised with the Memo's data protection lead before launch.</p></div>`;
 
+/* ===================== v6 upgrade: photos, icons, accessibility, gallery, map, impact, quiz, favourites ===================== */
+Object.assign(I18N.en,{nav_gallery:"Gallery",nav_map:"Map",nav_mine:"My Memo",nav_impact:"Impact",a11y_h:"Accessibility",read_aloud:"Read aloud",stop_read:"Stop reading",save:"Save",saved:"Saved",cite:"Cite",share:"Share link",print:"Print"});
+Object.assign(I18N.cy,{nav_gallery:"Oriel",nav_map:"Map",nav_mine:"Fy Memo",nav_impact:"Effaith",a11y_h:"Hygyrchedd",read_aloud:"Darllen yn uchel",stop_read:"Stopio darllen",save:"Cadw",saved:"Wedi'i gadw",cite:"Dyfynnu",share:"Rhannu dolen",print:"Argraffu"});
+const WM="https://upload.wikimedia.org/wikipedia/commons/",WT="https://thumb.wikimedia.org/wikipedia/commons/thumb/",LIC="https://creativecommons.org/licenses/by-sa/2.0/";
+const PHOTOS={
+ hall:{src:WM+"3/32/Celynen_Collieries_Workmen%27s_Memorial_Hall%2C_Newbridge%2C_Caerphilly_-_geograph.org.uk_-_2833482.jpg",page:"Celynen_Collieries_Workmen's_Memorial_Hall,_Newbridge,_Caerphilly_-_geograph.org.uk_-_2833482.jpg",t:"The Memorial Hall, Newbridge",d:"2012",by:"Jeremy Bolwell"},
+ hallp:{src:WM+"f/f3/Celynen_Collieries_Workmen%27s_Memorial_Hall%2C_Newbridge_-_geograph.org.uk_-_2244213.jpg",page:"Celynen_Collieries_Workmen's_Memorial_Hall,_Newbridge_-_geograph.org.uk_-_2244213.jpg",t:"The Memorial Hall frontage",d:"2011",by:"Jaggery"},
+ entrance:{src:WM+"b/bf/Meredith_Terrace_entrance_to_the_Memo%2C_Newbridge_-_geograph.org.uk_-_5226620.jpg",page:"Meredith_Terrace_entrance_to_the_Memo,_Newbridge_-_geograph.org.uk_-_5226620.jpg",t:"Meredith Terrace entrance to the Memo",d:"2016",by:"Jaggery"},
+ inst:{src:WM+"a/a8/Celynen_Collieries_Workmen%27s_Institute%2C_Newbridge_-_geograph.org.uk_-_2244197.jpg",page:"Celynen_Collieries_Workmen's_Institute,_Newbridge_-_geograph.org.uk_-_2244197.jpg",t:"The Workmen's Institute",d:"2011",by:"Jaggery"},
+ inst2:{src:WM+"e/e4/The_Celynen_Collieries_Workmen%27s_Institute%2C_Newbridge%2C_Caerphilly_-_geograph.org.uk_-_2833517.jpg",page:"The_Celynen_Collieries_Workmen's_Institute,_Newbridge,_Caerphilly_-_geograph.org.uk_-_2833517.jpg",t:"The Institute building",d:"2012",by:"Jeremy Bolwell"},
+ steam:{src:WM+"6/6a/Steam_at_Celynen_North_Colliery_%E2%80%93_1969_-_geograph.org.uk_-_6600858.jpg",page:"Steam_at_Celynen_North_Colliery_–_1969_-_geograph.org.uk_-_6600858.jpg",t:"Steam at Celynen North Colliery",d:"25 November 1969",by:"Alan Murray-Rust"},
+ south:{src:WM+"7/72/Celynen_South_Colliery%2C_Newbridge_%E2%80%93_1969_-_geograph.org.uk_-_6600865.jpg",page:"Celynen_South_Colliery,_Newbridge_–_1969_-_geograph.org.uk_-_6600865.jpg",t:"Celynen South Colliery",d:"1969",by:"Alan Murray-Rust"},
+ capstan:{src:WM+"5/5e/Celynen_North_Colliery_-_geograph.org.uk_-_731568.jpg",page:"Celynen_North_Colliery_-_geograph.org.uk_-_731568.jpg",t:"Celynen North Colliery",d:"1987",by:"Chris Allen"},
+ headgear:{src:WM+"e/e5/Celynen_North_Pit_-_geograph.org.uk_-_755013.jpg",page:"Celynen_North_Pit_-_geograph.org.uk_-_755013.jpg",t:"Celynen North pit headgear",d:"1987",by:"Chris Allen"},
+ north80:{src:WT+"4/49/Celynen_North_Colliery_taken_from_Hertfordshire_Rail_Tours_The_Valley_Basher_on_03_May_1980.jpg/1280px-Celynen_North_Colliery_taken_from_Hertfordshire_Rail_Tours_The_Valley_Basher_on_03_May_1980.jpg",page:"Celynen_North_Colliery_taken_from_Hertfordshire_Rail_Tours_The_Valley_Basher_on_03_May_1980.jpg",t:"Celynen North Colliery from a rail tour",d:"3 May 1980",by:"The Basingstoker"},
+ road:{src:WT+"7/78/North_Road%2C_Newbridge_-_geograph.org.uk_-_5330047.jpg/1280px-North_Road%2C_Newbridge_-_geograph.org.uk_-_5330047.jpg",page:"North_Road,_Newbridge_-_geograph.org.uk_-_5330047.jpg",t:"North Road, Newbridge",d:"2017",by:"M J Roscoe"},
+ station:{src:WT+"6/6d/Newbridge_railway_station%2C_Gwent_-_geograph.org.uk_-_8341648.jpg/1280px-Newbridge_railway_station%2C_Gwent_-_geograph.org.uk_-_8341648.jpg",page:"Newbridge_railway_station,_Gwent_-_geograph.org.uk_-_8341648.jpg",t:"Newbridge railway station",d:"2026",by:"Nigel Thompson"}
+};
+const ITEM_PHOTO={"story-built-by-miners":"inst2","story-picture-house":"hall","story-saved":"entrance","story-continuing":"hallp","event-1898-committee":"steam","event-1908-institute":"inst","event-1925-hall":"hallp","event-1985-closure":"headgear","event-1999-listing":"hall","event-2004-restoration-tv":"entrance","event-2014-reopening":"hallp","person-miners":"south","place-lobby":"entrance"};
+const credit=p=>`${esc(p.t)} (${esc(p.d)}). Photo: ${esc(p.by)}, <a href="${LIC}" rel="license">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p.page)}">Geograph / Wikimedia Commons</a>`;
+const ICO={story:'<path d="M4 5a2 2 0 0 1 2-2h5v17H6a2 2 0 0 0-2 2z"/><path d="M20 5a2 2 0 0 0-2-2h-5v17h5a2 2 0 0 1 2 2z"/>',
+ person:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',
+ place:'<path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M9 21v-6h6v6"/>',
+ event:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ object:'<rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/>',
+ oral:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+ contribution:'<path d="M4 5h16v11H9l-5 4z"/>',
+ heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+ a11y:'<circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v5l-3 6M12 15l3 6"/>',
+ speak:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+ link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+ quote:'<path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/>',
+ print:'<path d="M6 9V3h12v6M6 18H4v-7h16v7h-2"/><rect x="6" y="14" width="12" height="7"/>',
+ pin:'<path d="M12 21s-6-6.2-6-11a6 6 0 0 1 12 0c0 4.8-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>',
+ menu:'<path d="M4 7h16M4 12h16M4 17h16"/>'};
+const ic=(k,cls='')=>`<svg class="ico ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICO[k]||ICO.story}</svg>`;
+/* favourites ("My Memo") are kept in this browser only */
+const favs={get(){try{return JSON.parse(localStorage.getItem('mm_favs')||'[]')}catch(e){return[]}},has(id){return this.get().includes(id)},toggle(id){const f=this.get();const k=f.indexOf(id);k<0?f.push(id):f.splice(k,1);localStorage.setItem('mm_favs',JSON.stringify(f));return k<0}};
+function favBtn(id){const on=favs.has(id);return `<button type="button" class="fav" aria-pressed="${on}" aria-label="${on?'Remove from':'Save to'} My Memo" data-fav="${esc(id)}">${ic('heart')}</button>`}
+function toast(m){const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),2400)}
+card=function(i){const p=PHOTOS[ITEM_PHOTO[i.id]];
+ return `<div class="card t-${i.type}"><a href="#/item/${i.id}" style="color:inherit;text-decoration:none;display:flex;flex-direction:column;height:100%"><div class="art${p?' has-img':''}" aria-hidden="true">${p?`<img src="${p.src}" alt="" loading="lazy"><span class="badge">${ic(i.type)}</span>`:ic(i.type)}</div><div class="body"><span class="tag">${esc(t(i.type))}</span> <span class="count">${esc(i.date||'')}</span><h3>${esc(title(i))}</h3><p>${esc(summ(i))}</p></div></a>${favBtn(i.id)}</div>`};
+const _home=V.home;
+V.home=()=>{const h=_home();const p=PHOTOS.hall;const n=all().length;
+ const hero=`<div class="hero photo"><img class="bg" src="${p.src}" alt="" fetchpriority="high"><div class="shade"></div><div class="wrap"><div class="kicker">${t('hero_k')}</div><h1>${t('hero_h')}</h1><p>${t('hero_p')}</p>
+ <form class="search" role="search" onsubmit="location.hash='#/explore?q='+encodeURIComponent(this.q.value);return false"><label class="sr" for="q">${t('search_btn')}</label><input id="q" name="q" list="sugg" autocomplete="off" placeholder="${t('search_ph')}"><button class="btn">${t('search_btn')}</button></form>
+ <div class="quick" aria-label="Popular searches">${["Dire Straits","cinema","colliery","1925","Restoration","ballroom"].map(x=>`<a href="#/explore?q=${encodeURIComponent(x)}">${x}</a>`).join('')}</div></div>
+ <div class="credit">Photo: ${esc(p.by)}, <a href="${LIC}">CC BY-SA 2.0</a></div></div>
+ <div class="stats"><div class="wrap"><div><b data-count="${n}">${n}</b><span>Records</span></div><div><b data-count="${JOURNEYS.length}">${JOURNEYS.length}</b><span>Story journeys</span></div><div><b data-count="${Object.keys(PHOTOS).length}">${Object.keys(PHOTOS).length}</b><span>Open-licence photos</span></div><div><b data-count="2">2</b><span>Languages</span></div><div><b>1908</b><span>Institute opened</span></div></div></div>
+ <section class="reveal"><div class="wrap"><div class="featured"><img src="${PHOTOS.steam.src}" alt="Steam rising over the buildings of Celynen North Colliery in 1969" loading="lazy"><div class="txt"><div class="kicker">Featured story</div><h2 style="font-size:2rem;margin:.4rem 0 .8rem;color:var(--teal)">Built by miners' pennies</h2><p>The Memo was paid for by the men of the Celynen collieries, who gave a share of their wages to build a place for learning, leisure and remembrance. Follow their story from the pit to the picture house.</p><p class="ph-credit" style="color:var(--muted)">${credit(PHOTOS.steam)}</p><div class="pill-nav"><a class="btn" href="#/journey/pit-to-picture-house">Start the journey</a><a class="btn ghost" href="#/map">${ic('pin')} See the map</a></div></div></div></div></section>`;
+ return h.replace(/^<div class="hero">[\s\S]*?<\/form><\/div><\/div>/,hero).replace(/<section style="padding-top:0">/g,'<section class="reveal" style="padding-top:0">')
+  +`<section class="reveal"><div class="wrap"><div class="sec-h"><div><h2>Gallery</h2><span class="count">Open-licence photographs of the Memo and the Celynen collieries</span></div><a href="#/gallery">${t('nav_gallery')} →</a></div><div class="gal" style="columns:4 220px">${["hallp","south","inst","headgear"].map(k=>galBtn(k)).join('')}</div></div></section>`;
+};
+const _item=V.item;
+V.item=(id)=>{let h=_item(id);const i=byId(id);if(!i)return h;const p=PHOTOS[ITEM_PHOTO[id]];
+ const tools=`<div class="tools">${favBtn(id).replace('class="fav"','class="favt"').replace(ic('heart'),ic('heart')+' '+(favs.has(id)?t('saved'):t('save')))}<button type="button" data-read>${ic('speak')} ${t('read_aloud')}</button><button type="button" data-cite="${esc(id)}">${ic('quote')} ${t('cite')}</button><button type="button" data-copy>${ic('link')} ${t('share')}</button><button type="button" onclick="print()">${ic('print')} ${t('print')}</button></div>`;
+ const fig=p?`<figure class="figure"><img src="${p.src}" alt="${esc(p.t)}, ${esc(p.d)}"><figcaption>${credit(p)}</figcaption></figure>`:'';
+ h=h.replace(/(<p class="lede"[^>]*>[\s\S]*?<\/p>)/,`$1${tools}${fig}`);
+ return h;
+};
+function galBtn(k){const p=PHOTOS[k];return `<button type="button" data-lb="${k}" aria-label="Open photo: ${esc(p.t)}, ${esc(p.d)}"><img src="${p.src}" alt="" loading="lazy"><span>${esc(p.t)} · ${esc(p.d)}</span></button>`}
+V.gallery=()=>`<div class="wrap"><div class="crumbs"><a href="#/">${t('nav_home')}</a> › ${t('nav_gallery')}</div><h1 class="serif">Gallery</h1><p class="lede">Photographs of the Memo, the Institute and the Celynen collieries that are already free to reuse. In the live platform, the Memo's own collection would sit here too, with each image catalogued, credited and linked to the people, places and events it shows.</p><div class="gal">${Object.keys(PHOTOS).map(galBtn).join('')}</div><p class="note">All photographs are from Geograph Britain and Ireland via Wikimedia Commons under CC BY-SA 2.0, credited on each image. Select a photo to enlarge it; use the arrow keys to move between photos and Escape to close.</p></div>`;
+/* lightbox */
+const LB=document.createElement('div');LB.className='lb';LB.hidden=true;LB.setAttribute('role','dialog');LB.setAttribute('aria-modal','true');LB.setAttribute('aria-label','Photo viewer');
+LB.innerHTML='<button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous photo">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="nx" aria-label="Next photo">›</button>';document.body.appendChild(LB);
+let lbKeys=[],lbI=0,lbBack=null;
+function lbShow(k){lbI=lbKeys.indexOf(k);const p=PHOTOS[k];LB.querySelector('img').src=p.src;LB.querySelector('img').alt=`${p.t}, ${p.d}`;LB.querySelector('figcaption').innerHTML=credit(p)}
+function lbOpen(k,from){lbKeys=Array.from(document.querySelectorAll('[data-lb]')).map(b=>b.dataset.lb);lbBack=from;lbShow(k);LB.hidden=false;LB.querySelector('.x').focus()}
+function lbClose(){LB.hidden=true;lbBack&&lbBack.focus()}
+LB.querySelector('.x').onclick=lbClose;LB.querySelector('.pv').onclick=()=>lbShow(lbKeys[(lbI-1+lbKeys.length)%lbKeys.length]);LB.querySelector('.nx').onclick=()=>lbShow(lbKeys[(lbI+1)%lbKeys.length]);
+LB.addEventListener('click',e=>{if(e.target===LB)lbClose()});
+addEventListener('keydown',e=>{if(LB.hidden)return;if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')LB.querySelector('.nx').click();if(e.key==='ArrowLeft')LB.querySelector('.pv').click();if(e.key==='Tab'){const f=[...LB.querySelectorAll('button')];const k=f.indexOf(document.activeElement);e.preventDefault();f[(k+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
+/* schematic map */
+const PLACES=[
+ {id:"memo",x:330,y:300,n:"The Memo (Institute and Memorial Hall)",p:"entrance",d:"The Celynen Collieries Workmen's Institute (1908) and Memorial Hall (1925), on the High Street and Meredith Terrace.",l:"#/item/story-built-by-miners"},
+ {id:"north",x:300,y:110,n:"Celynen North Colliery",p:"headgear",d:"One of the two Celynen pits whose miners paid for the Memo. Photographed in 1969, 1980 and 1987.",l:"#/explore?q=colliery"},
+ {id:"south",x:250,y:470,n:"Celynen South Colliery",p:"south",d:"The second Celynen pit. Both Celynen collieries closed in 1985.",l:"#/item/event-1985-closure"},
+ {id:"station",x:200,y:340,n:"Newbridge railway station",p:"station",d:"On the Ebbw Valley line. The nearest station for visitors coming by train.",l:"#/about"},
+ {id:"road",x:375,y:200,n:"North Road",p:"road",d:"Streets of terraced houses where many mining families lived.",l:"#/explore?q=miners"}];
+V.map=(qs)=>{const sel=new URLSearchParams(qs).get('p')||'memo';const s=PLACES.find(x=>x.id===sel)||PLACES[0];const ph=PHOTOS[s.p];
+ return `<div class="wrap"><div class="crumbs"><a href="#/">${t('nav_home')}</a> › ${t('nav_map')}</div><h1 class="serif">The Memo and its valley</h1><p class="lede">The places behind the story, from the pits that paid for the Memo to the streets where the miners lived. Select a place to see photographs and linked records.</p>
+ <div class="mapwrap"><svg class="map" viewBox="0 0 600 560" role="group" aria-label="Schematic map of Newbridge. Not to scale.">
+ <defs><pattern id="hill" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 14L7 7 14 14" fill="none" stroke="#dde9e4" stroke-width="1"/></pattern></defs>
+ <rect width="600" height="560" fill="url(#hill)"/>
+ <path d="M240 0C250 90 270 160 250 240S230 360 260 430 300 520 290 560" fill="none" stroke="#7fb6c9" stroke-width="16" stroke-linecap="round"/>
+ <text x="30" y="140" font-size="13" fill="#3d7d93" font-style="italic">Afon Ebwy / Ebbw River →</text>
+ <path d="M200 0C215 120 205 230 195 330S210 480 230 560" fill="none" stroke="#555" stroke-width="3" stroke-dasharray="10 6"/>
+ <text x="40" y="420" font-size="12" fill="#444">Ebbw Valley railway →</text>
+ <path d="M300 0C320 120 350 220 345 330S320 470 330 560" fill="none" stroke="#fff" stroke-width="9"/><path d="M300 0C320 120 350 220 345 330S320 470 330 560" fill="none" stroke="#d7cfc2" stroke-width="5"/>
+ <text x="360" y="420" font-size="12" fill="#555">A472 / High Street (indicative)</text>
+ ${PLACES.map(p=>`<g class="pin${p.id===s.id?' on':''}" tabindex="0" role="button" aria-label="${esc(p.n)}" data-pin="${p.id}"><circle class="o" cx="${p.x}" cy="${p.y}" r="12" fill="${p.id==='memo'?'#df645b':'#035255'}" stroke="#fff" stroke-width="3"/><text x="${p.id==='station'?p.x-18:p.x+18}" y="${p.y+5}" text-anchor="${p.id==='station'?'end':'start'}" paint-order="stroke" stroke="#eaf1ee" stroke-width="4" font-size="14" font-weight="600" fill="#123">${esc(p.id==='station'?'Newbridge station':p.n.split(' (')[0])}</text></g>`).join('')}
+ <text x="12" y="548" font-size="11" fill="#555">Schematic, not to scale. Positions are indicative and would be checked with the Memo.</text></svg>
+ <div class="panel mapinfo" aria-live="polite"><img src="${ph.src}" alt="${esc(ph.t)}, ${esc(ph.d)}"><p class="ph-credit" style="color:var(--muted)">${credit(ph)}</p><h2 style="font-size:1.4rem;color:var(--teal);margin:.4rem 0">${esc(s.n)}</h2><p>${esc(s.d)}</p><a class="btn small" href="${s.l}">Related records →</a></div></div>
+ <p class="note">In the live platform this becomes a real map (OpenStreetMap, no tracking cookies), with every record that has a location shown as a pin, and a walking trail that visitors can follow on their phones around Newbridge.</p></div>`};
+/* impact dashboard: illustrative numbers for Heritage Fund reporting */
+V.impact=()=>{const recs=all();const byT={};recs.forEach(i=>byT[i.type]=(byT[i.type]||0)+1);const mx=Math.max(...Object.values(byT));
+ const contrib=store.get();const pend=contrib.filter(c=>c.status!=='approved').length;
+ const bar=(l,v,m,s='')=>`<div class="r"><span>${esc(l)}</span><span class="t" role="img" aria-label="${esc(l)}: ${v}${s}"><i style="width:${Math.round(v/m*100)}%"></i></span><b>${v}${s}</b></div>`;
+ const months=[["Jan",0],["Feb",0],["Mar",0],["Apr",0],["May",0],["Jun",0]];
+ return `<div class="wrap"><div class="crumbs"><a href="#/">${t('nav_home')}</a> › ${t('nav_impact')}</div><h1 class="serif">Impact dashboard</h1><p class="lede">A live view of what the platform is achieving, built for the Memo's board and for National Lottery Heritage Fund reporting. Collection figures below are real counts from this prototype; audience figures will fill in from cookie-free analytics once the site is live.</p>
+ <div class="kpis"><div class="panel"><b>${recs.length}</b><span>Records published</span></div><div class="panel"><b>${JOURNEYS.length}</b><span>Story journeys</span></div><div class="panel"><b>${ITEMS.filter(i=>i.cySummary).length}</b><span>Records with Welsh text</span></div><div class="panel"><b>${contrib.length}</b><span>Memories shared in this browser (${pend} awaiting moderation)</span></div><div class="panel"><b>${favs.get().length}</b><span>Records saved to My Memo</span></div></div>
+ <div class="split"><div class="panel"><h2 style="font-size:1.2rem;color:var(--teal)">Collection by record type</h2><div class="bars">${Object.entries(byT).map(([k,v])=>bar(t(k),v,mx)).join('')}</div></div>
+ <div class="panel"><h2 style="font-size:1.2rem;color:var(--teal)">Heritage Fund outcomes tracked</h2><ul style="margin:0;padding-left:1.1rem"><li>A wider range of people involved in heritage (contributors by age group, postcode area and first-time participation, gathered with consent)</li><li>People learn about heritage (journeys completed, learning packs downloaded, quiz plays)</li><li>Heritage is better explained and in better condition (records catalogued, Welsh coverage, accessibility checks passed)</li><li>Volunteer hours logged by the moderation and cataloguing team</li></ul><p class="note">Exportable as CSV for quarterly progress reports.</p></div></div></div>`};
+/* quiz built from the dated event records */
+let QZ={n:0,score:0};
+V.quiz=()=>{const ev=ITEMS.filter(i=>i.type==='event'&&/\d{4}/.test(i.date||'')&&!/\d{4}s/.test(i.date));if(QZ.n>=6){const s=QZ.score;QZ={n:0,score:0,order:null};return `<div class="wrap quiz"><h1 class="serif">Memo quiz</h1><div class="panel" style="text-align:center"><p class="kicker">Your score</p><p style="font:700 4rem var(--head);color:var(--teal);margin:.2rem 0">${s} / 6</p><p>${s>=5?'Da iawn! You know your Memo.':'Explore the timeline and try again.'}</p><div class="pill-nav" style="justify-content:center"><a class="btn" href="#/quiz?r=${Date.now()}">Play again</a><a class="btn ghost" href="#/timeline">${t('nav_timeline')}</a></div></div></div>`}
+ if(!QZ.order)QZ.order=ev.map(e=>e.id).sort(()=>Math.random()-.5);const q=byId(QZ.order[QZ.n%QZ.order.length]);const y=+(q.date.match(/\d{4}/)[0]);
+ const opts=[y];while(opts.length<4){const c=y+[-20,-13,-7,-4,6,9,14,21][Math.floor(Math.random()*8)];if(!opts.includes(c))opts.push(c)}opts.sort(()=>Math.random()-.5);
+ return `<div class="wrap quiz"><div class="crumbs"><a href="#/">${t('nav_home')}</a> › <a href="#/learning">${t('nav_learning')}</a> › Quiz</div><h1 class="serif">Memo quiz</h1><p class="lede">Questions are generated from the catalogue's dated records, so the quiz grows as the collection grows. Ideal for KS2 and KS3 classes.</p>
+ <div class="panel"><span class="kicker">Question ${QZ.n+1} of 6 · score ${QZ.score}</span><p class="q">In which year: ${esc(q.title)}?</p><div class="ans" role="group" aria-label="Answers">${opts.map(o=>`<button type="button" data-qa="${o}" data-ok="${y}" data-id="${q.id}">${o}</button>`).join('')}</div><p aria-live="polite" class="qfb" style="min-height:1.6rem;margin-top:.8rem"></p></div></div>`};
+V.mine=()=>{const l=favs.get().map(byId).filter(Boolean);return `<div class="wrap"><div class="crumbs"><a href="#/">${t('nav_home')}</a> › ${t('nav_mine')}</div><h1 class="serif">My Memo</h1><p class="lede">Records you have saved. Visitors can build a personal collection to come back to, share with family, or use for a school project. Saved in this browser only, with no account needed.</p>${l.length?`<div class="tools"><button type="button" data-copylist>${ic('link')} Copy my list</button><button type="button" onclick="print()">${ic('print')} ${t('print')}</button></div><div class="grid">${l.map(card).join('')}</div>`:`<div class="panel"><p>Nothing saved yet. Select the heart on any record to keep it here.</p><a class="btn" href="#/explore">${t('nav_explore')}</a></div>`}</div>`};
+/* search suggestions */
+const DL=document.createElement('datalist');DL.id='sugg';document.body.appendChild(DL);
+function fillSugg(){DL.innerHTML=all().map(i=>`<option value="${esc(title(i))}">`).join('')+["Dire Straits","cinema","colliery","ballroom","Restoration","miners","Welsh"].map(x=>`<option value="${x}">`).join('')}
+/* accessibility toolbar */
+const A11Y={get(){try{return JSON.parse(localStorage.getItem('mm_a11y')||'{}')}catch(e){return{}}},set(v){localStorage.setItem('mm_a11y',JSON.stringify(v));applyA11y()}};
+function applyA11y(){const s=A11Y.get();const r=document.documentElement;r.classList.remove('fs-1','fs-2');if(s.fs)r.classList.add('fs-'+s.fs);['hc','dys','rm'].forEach(k=>r.classList.toggle(k,!!s[k]));document.querySelectorAll('.a11y [data-a]').forEach(b=>{const k=b.dataset.a;b.setAttribute('aria-pressed',k.startsWith('fs')?String((s.fs||0)==+k.slice(2)):String(!!s[k]))})}
+const AX=document.createElement('div');AX.className='a11y';
+AX.innerHTML=`<button type="button" aria-expanded="false" aria-controls="a11yp" aria-label="Accessibility options">${ic('a11y')}</button><div class="pnl" id="a11yp" hidden><h2 class="serif" data-i18n="a11y_h">Accessibility</h2>
+<div class="opt"><span>Text size</span><span><button data-a="fs0" aria-label="Standard text">A</button> <button data-a="fs1" aria-label="Larger text" style="font-size:.95rem">A</button> <button data-a="fs2" aria-label="Largest text" style="font-size:1.1rem">A</button></span></div>
+<div class="opt"><span>High contrast</span><button data-a="hc">On/off</button></div>
+<div class="opt"><span>Easy-read spacing</span><button data-a="dys">On/off</button></div>
+<div class="opt"><span>Reduce motion</span><button data-a="rm">On/off</button></div>
+<div class="opt"><span>Read this page</span><button data-read>${ic('speak')}</button></div>
+<p class="note" style="margin:.6rem 0 0;font-size:.75rem">Settings are remembered on this device. They work alongside your own browser and screen-reader settings.</p></div>`;document.body.appendChild(AX);
+AX.firstElementChild.onclick=function(){const p=AX.querySelector('.pnl');p.hidden=!p.hidden;this.setAttribute('aria-expanded',String(!p.hidden))};
+AX.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const s=A11Y.get();const k=b.dataset.a;if(k.startsWith('fs'))s.fs=+k.slice(2);else s[k]=!s[k];A11Y.set(s)});
+function readAloud(btn){if(!('speechSynthesis' in window)){toast('Read aloud is not supported in this browser');return}if(speechSynthesis.speaking){speechSynthesis.cancel();return}
+ const el=document.querySelector('#main article')||document.getElementById('main');const u=new SpeechSynthesisUtterance(el.innerText.replace(/\s+/g,' ').slice(0,6000));u.lang=LANG==='cy'?'cy-GB':'en-GB';const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.startsWith(u.lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);toast(t('read_aloud')+'…')}
+/* delegated actions */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fav],[data-lb],[data-read],[data-cite],[data-copy],[data-copylist],[data-qa],[data-pin]');if(!b)return;
+ if(b.dataset.fav){e.preventDefault();const on=favs.toggle(b.dataset.fav);document.querySelectorAll(`[data-fav="${CSS.escape(b.dataset.fav)}"]`).forEach(x=>{x.setAttribute('aria-pressed',on);if(x.classList.contains('favt'))x.innerHTML=ic('heart')+' '+(on?t('saved'):t('save'))});toast(on?'Saved to My Memo':'Removed from My Memo')}
+ else if(b.dataset.lb)lbOpen(b.dataset.lb,b);
+ else if(b.hasAttribute('data-read'))readAloud(b);
+ else if(b.dataset.cite){const i=byId(b.dataset.cite);const c=`Newbridge Memo (2026) '${i.title}' [record NM:${i.id}]. Available at: ${location.href.split('#')[0]}#/item/${i.id} (Accessed: ${new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}).`;navigator.clipboard&&navigator.clipboard.writeText(c);toast('Harvard citation copied')}
+ else if(b.hasAttribute('data-copy')){navigator.clipboard&&navigator.clipboard.writeText(location.href);toast('Link copied')}
+ else if(b.hasAttribute('data-copylist')){navigator.clipboard&&navigator.clipboard.writeText(favs.get().map(id=>`${byId(id).title}: ${location.href.split('#')[0]}#/item/${id}`).join('\n'));toast('List copied')}
+ else if(b.dataset.qa){const ok=b.dataset.qa===b.dataset.ok;b.parentNode.querySelectorAll('button').forEach(x=>{x.disabled=true;if(x.dataset.qa===x.dataset.ok)x.classList.add('ok')});if(!ok)b.classList.add('no');if(ok)QZ.score++;QZ.n++;
+  document.querySelector('.qfb').innerHTML=`${ok?'Correct!':'Not quite: it was '+b.dataset.ok+'.'} <a href="#/item/${b.dataset.id}">Read the record</a> · <a href="#/quiz?n=${QZ.n}">${QZ.n>=6?'See your score':'Next question'} →</a>`}
+ else if(b.dataset.pin)location.hash='#/map?p='+b.dataset.pin});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset&&e.target.dataset.pin){e.preventDefault();location.hash='#/map?p='+e.target.dataset.pin}});
+/* scroll reveal and counters */
+let IO=null;function reveal(){const rm=matchMedia('(prefers-reduced-motion: reduce)').matches||A11Y.get().rm;document.querySelectorAll('.reveal').forEach(s=>{if(rm||!('IntersectionObserver' in window)){s.classList.add('in');return}IO=IO||new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');IO.unobserve(x.target)}}),{rootMargin:'0px 0px -60px 0px'});IO.observe(s)});
+ if(!rm)document.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count;let k=0;const st=()=>{k++;n.textContent=Math.round(to*Math.min(1,k/30));if(k<30)requestAnimationFrame(st)};st()})}
+/* mobile menu */
+(function(){const nav=document.querySelector('nav.main');const mb=document.createElement('button');mb.type='button';mb.className='menu-btn';mb.setAttribute('aria-expanded','false');mb.setAttribute('aria-controls','mainnav');nav.id='mainnav';mb.innerHTML=ic('menu')+' Menu';nav.parentNode.insertBefore(mb,nav);mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',String(o))};nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}})
+ const after=nav.querySelector('[data-nav="building"]');[['gallery','nav_gallery'],['map','nav_map']].reverse().forEach(([v,k])=>{const a=document.createElement('a');a.href='#/'+v;a.dataset.nav=v;a.dataset.i18n=k;a.textContent=t(k);after.after(a)});
+ const mine=document.createElement('a');mine.href='#/mine';mine.dataset.nav='mine';mine.setAttribute('aria-label','My Memo, saved records');mine.innerHTML=ic('heart')+' '+t('nav_mine');nav.appendChild(mine);
+ const fp=document.querySelector('footer.site .cols>div:nth-child(2) p');fp.insertAdjacentHTML('afterbegin','<a href="#/research">For researchers</a><br><a href="#/themes">Browse by theme</a><br><a href="#/impact">Impact dashboard</a><br><a href="#/quiz">Memo quiz (schools)</a><br><a href="#/gallery">Gallery and photo credits</a><br>');})();
+applyA11y();
+
 /* ---------- Router ---------- */
 function route(){
  const h=location.hash.replace(/^#\/?/,'');const [path,qs='']=h.split('?');const parts=path.split('/');const view=parts[0]||'home';
  const el=document.getElementById('main');
- const fn={home:()=>V.home(),explore:()=>V.explore(qs),item:()=>V.item(parts[1]),journeys:()=>V.journeys(),journey:()=>V.journey(parts[1],qs),timeline:()=>V.timeline(),contribute:()=>V.contribute(qs),thanks:()=>V.thanks(),admin:()=>V.admin(),research:()=>V.research(qs),about:()=>V.about(),building:()=>V.building(),learning:()=>V.learning(),staff:()=>V.staff(),accessibility:()=>V.accessibility(),themes:()=>V.themes(),privacy:()=>V.privacy()}[view]||V.notfound;
+ const fn={home:()=>V.home(),explore:()=>V.explore(qs),item:()=>V.item(parts[1]),journeys:()=>V.journeys(),journey:()=>V.journey(parts[1],qs),timeline:()=>V.timeline(),contribute:()=>V.contribute(qs),thanks:()=>V.thanks(),admin:()=>V.admin(),research:()=>V.research(qs),about:()=>V.about(),building:()=>V.building(),learning:()=>V.learning(),staff:()=>V.staff(),accessibility:()=>V.accessibility(),themes:()=>V.themes(),privacy:()=>V.privacy(),gallery:()=>V.gallery(),map:()=>V.map(qs),impact:()=>V.impact(),quiz:()=>V.quiz(),mine:()=>V.mine()}[view]||V.notfound;
  el.innerHTML=fn();document.querySelectorAll('[data-nav]').forEach(a=>a.toggleAttribute('aria-current',a.dataset.nav===view)||a.dataset.nav===view&&a.setAttribute('aria-current','page'));
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  document.querySelectorAll('[data-i18n]').forEach(n=>n.textContent=t(n.dataset.i18n));
- document.documentElement.lang=LANG==='cy'?'cy':'en-GB';
+ document.documentElement.lang=LANG==='cy'?'cy':'en-GB';fillSugg();reveal();if('speechSynthesis' in window)speechSynthesis.cancel();
  if(view!=='home'||h)el.focus({preventScroll:true});window.scrollTo(0,0);
 }
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{LANG=b.dataset.lang;localStorage.setItem('mm_lang',LANG);document.querySelectorAll('[data-lang]').forEach(x=>x.setAttribute('aria-pressed',x===b));route()}));

@@ -38,7 +38,7 @@ export default {
     h.set("Content-Type", asset.type);
     // Tender demos are single self-contained pages with inline code and Google Fonts, so they get a looser policy.
     if (path.startsWith("/newbridge-demo/")) {
-      h.set("Content-Security-Policy", "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; base-uri 'self'; frame-ancestors 'none'; object-src 'none'");
+      h.set("Content-Security-Policy", "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org; base-uri 'self'; frame-ancestors 'none'; object-src 'none'");
       h.set("X-Robots-Tag", "noindex, nofollow");
     }
     h.set("Cache-Control", path.startsWith("/fonts/") ? "public, max-age=31536000, immutable" : "public, max-age=300");
